@@ -5,6 +5,9 @@
       "namespace": "android_app",
       "package_name": "com.sycheng.trip_spending",
       "sha256_cert_fingerprints": [
+        "00:56:FD:20:EB:F2:98:AB:AF:B2:64:03:55:BE:8B:17:82:E7:4D:DC:FC:C7:3C:4A:9F:48:D5:7D:4E:A4:D3:51",
+        "65:1A:D8:4B:16:F2:33:3F:76:22:DC:B8:E7:E2:B8:4D:5A:98:F2:F8:65:82:3B:AC:96:E0:5A:70:37:19:25:10",
+        "AD:4C:6B:00:18:23:05:7F:4B:13:C3:A7:E6:BC:40:21:AC:16:1F:8F:D8:DE:21:3C:51:3A:34:52:71:28:51:7B",
         "44:0B:6B:66:F5:75:8C:75:10:29:36:E3:BF:E5:CF:40:05:1E:BC:DA:9F:53:F2:1C:F0:58:82:8C:B4:10:61:41"
       ]
     }
